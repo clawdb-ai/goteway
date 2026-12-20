@@ -125,3 +125,7 @@ go test ./...
 ```
 
 *Build the goat path. Keep the gateway calm.*
+
+## 许可证
+
+**MIT + No Claude（`MITNC-1.0`, `LicenseRef-MITNC-1.0`）** — 详见 [`LICENSE`](LICENSE)。排除 Anthropic, PBC、Claude、Claude Code 及相关爬虫与代理。
