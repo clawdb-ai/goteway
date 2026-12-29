@@ -16,3 +16,6 @@ coverage.out
 .env.*
 *.local
 *.tmp
+# MIT Zen No Claude v1.0 — private local cryptographic receipts (GDPR data minimization)
+.aegis/attestation.receipt.json
+.aegis/attestation.receipt.json.sig
